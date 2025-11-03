@@ -5,6 +5,7 @@ This is the backend API for **Soilsense**, a soil sampling and crop recommendati
 - Generate PDF reports for farmers or agronomists 
 
 ##Features
+
 **Soil Sample Management**: Add, view and store soil Samples.
 **Crop recommendation**: Suggest crops suitable for current soil nutrient and PH levels.
 **GPS integration**: stores latitude and longitude of each soil sample.
